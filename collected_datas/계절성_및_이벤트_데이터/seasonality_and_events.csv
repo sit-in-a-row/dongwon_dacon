@@ -1,0 +1,13 @@
+Year,Month,Public_Holiday_Count,Holiday_Name,Season,Avg_Temp_Seoul,Avg_Precip_Seoul,Promotion_Yogurt,Promotion_MilkCoffee
+2024,7,0,NA,Summer,25.3,395,1,1
+2024,8,1,광복절,Summer,25.8,364,1,0
+2024,9,3,추석 연휴,Fall,21.2,169,0,0
+2024,10,2,"개천절, 한글날",Fall,14.8,50,0,0
+2024,11,0,NA,Winter,7.2,53,0,0
+2024,12,1,기독탄신일,Winter,0.4,25,0,0
+2025,1,4,"새해, 설날 연휴",Winter,-2.3,21,0,0
+2025,2,0,NA,Winter,0.0,25,0,0
+2025,3,2,"삼일절, 대체공휴일",Spring,5.7,46,0,0
+2025,4,0,NA,Spring,12.5,65,0,0
+2025,5,2,"어린이날, 부처님오신날",Spring,17.7,106,0,0
+2025,6,1,현충일,Summer,22.4,133,0,0
